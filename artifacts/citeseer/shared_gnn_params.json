@@ -1,0 +1,37 @@
+{
+  "params": {
+    "gcn": {
+      "hidden_channels": 256,
+      "n_layers": 2,
+      "lr": 0.007641461162724935,
+      "weight_decay": 1.0122313526448135e-07,
+      "dropout": 0.6652362397662664,
+      "activation": "elu",
+      "batch_norm": false,
+      "scheduler": "none",
+      "heads": null
+    },
+    "sage": {
+      "hidden_channels": 64,
+      "n_layers": 2,
+      "lr": 0.004031289642190147,
+      "weight_decay": 1.1489133507414584e-06,
+      "dropout": 0.4641358067196771,
+      "activation": "leaky_relu",
+      "batch_norm": false,
+      "scheduler": "none",
+      "heads": null
+    },
+    "gat": {
+      "hidden_channels": 32,
+      "n_layers": 3,
+      "lr": 0.00660879211516855,
+      "weight_decay": 3.9184729322994793e-07,
+      "dropout": 0.2690625868480271,
+      "activation": "leaky_relu",
+      "batch_norm": false,
+      "scheduler": "none",
+      "heads": 8
+    }
+  }
+}

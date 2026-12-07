@@ -1,0 +1,9 @@
+{
+  "params": {
+    "hidden_channels": 128,
+    "latent_channels": 128,
+    "lr": 0.0002573123443809368,
+    "weight_decay": 0.00044425118797883893,
+    "dropout": 0.4536760760772536
+  }
+}
